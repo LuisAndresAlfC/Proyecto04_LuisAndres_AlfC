@@ -1,0 +1,53 @@
+
+/* Lo coloco para darle color al footer */
+footer {
+    background-color: black;
+    margin-top: auto;
+}
+
+/* El cuerpo de la web */
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: black !important;
+}
+
+/* Le coloco esto a las imagenes para que cubran el contorno */
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+/* Las utilizo en el caroucel asi evito que su tamaño sea excesivo */
+#imagen1 {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+}
+
+/* Colordel <h2> */
+h2 {
+    color: white !important;
+}
+
+/* .card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}   No me acuerdo como usarlo*/
+
+/* .card-hover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+  z-index: 10;
+} */
+
+/* Asigno color */
+label, .form-control {
+  color: white !important;
+}
+
+/* Le doy una tipodragia diferenre a la info y titulo de las cards */
+.card {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

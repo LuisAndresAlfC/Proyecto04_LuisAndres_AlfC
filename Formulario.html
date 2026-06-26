@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+
+    <link rel="stylesheet" href="assets/CSS/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- NavBar -->
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="assets/Gif/nike.gif" alt="Logo" width="80" height="80">
+                <span class="ms-2">Formulario</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <div class="navbar-nav me-auto">
+                    <a class="nav-link active" href="Estilos.html">Estilos</a>
+                    <a class="nav-link disabled" href="Formulario.html">Formulario de Compra</a>
+                </div>
+
+                <!-- Barra de Busqueda con Boton de Buscar -->
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-success">Buscar</button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <br>
+
+    <h2 class="text-center">Formulario de Compra</h2>
+
+    <!-- Contenedor del formulario -->
+    <div class="container w-75 mt-3">
+
+        <!-- Aqui cada parte del formulario -->
+        <div class="mb-3">
+            <label class="form-label">Digite su correo electronico</label>
+            <input type="email" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Digite el nombre del tennis a comprar</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Algun detalle sobre su pedido</label>
+            <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="d-grid gap-2 col-6 mx-auto">
+            <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Enviar
+            </button>
+        </div>
+
+
+        <!-- Estoy empleando un Modal que consiste en abrir una pequeña subpestaña al navegador que muestra un texto con 2 botones -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Deseas Enviar Tus Datos?</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        Cerrar pestaña o Enviar
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar Pestaña</button>
+                        <button type="button" class="btn btn-primary">Enviar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+
+
+        <!-- Aqui Empleo Barra de Progreso -->
+        <h2 class="text-center">Barra de Progreso de tu compra</h2>
+
+        <br>
+
+        <div class="progress">
+            <div class="progress-bar bg-dark" style="width: 25%">25%</div>
+        </div>
+
+        <br>
+
+
+
+        <!-- Uso de Cases -->
+        <h2 class="text-center">Comentarios de nuestros clientes</h2>
+
+        <br>
+
+        <div class="row justify-content-center g-4">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <h5>Excelente servicio</h5>
+                        <p>Los tenis llegaron rapido y en perfecto estado.</p>
+                        <p class="text-muted mb-0">Calificacion del cliente: 5/5</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <h5>Muy buena calidad</h5>
+                        <p>Producto igual a las fotos, muy satisfecho.</p>
+                        <p class="text-muted mb-0">Calificacion del cliente: 5/5</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <h5>Recomendado</h5>
+                        <p>Facil compra y buena atencion al cliente.</p>
+                        <p class="text-muted mb-0">Calificacion del cliente: 5/5</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Uso de Pagination -->
+
+    <nav aria-label="">
+        <ul class="pagination justify-content-center">
+            <li class="page-item"><a href="Estilos.html" class="page-link">Previous</a></li>
+            <li class="page-item"><a class="page-link" href="index.html">1</a></li>
+            <li class="page-item"><a class="page-link" href="Estilos.html">2</a></li>
+            <li class="page-item active">
+                <a class="page-link" href="Formulario.html" aria-current="page">3</a>
+            </li>
+        </ul>
+    </nav>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p class="mb-0">Todos los derechos reservados &copy; 2026</p>
+    </footer>
+
+</body>
+
+</html>

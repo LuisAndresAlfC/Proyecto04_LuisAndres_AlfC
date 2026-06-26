@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilos</title>
+    <link rel="stylesheet" href="assets/CSS/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+</head>
+
+<body>
+
+    <!-- NavBar -->
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="assets/Gif/nike.gif" alt="Logo" width="80" height="80">
+                <span class="ms-2">Inicio</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <div class="navbar-nav me-auto">
+                    <a class="nav-link disabled" href="Estilos.html">Estilos</a>
+                    <a class="nav-link active" href="Formulario.html">Formulario de Compra</a>
+                </div>
+
+                <!-- Barra de Busqueda con Boton de Buscar -->
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-success">Buscar</button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+    <br>
+
+    <h2 class="text-center">Estilos Disponibles</h2>
+
+    <br>
+
+
+    <!-- Contenedor de las Cases de estilos Tennis -->
+    <div class="container">
+        <div class="d-flex flex-wrap gap-4 justify-content-center">
+            <div class="card" style="width: 18rem;">
+                <img src="assets/Imagenes/AIR+JORDAN+1+LOW.avif" class="card-img-top" alt="Jordan 1">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Air Jordan 1 Low Light Smoke Grey </h5>
+                    <p class="card-text text-justify">Diseño en tonos grises y negros, ideal para quienes buscan un
+                        look moderno.</p>
+                    <div class="d-grid gap-2 col-6 mx-auto">
+                        <a href="Formulario.html" class="btn btn-dark">Comprar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="assets/Imagenes/Jordan 1.png" class="card-img-top" alt="Jordan 1">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Air Jordan 1 Low Game Royal </h5>
+                    <p class="card-text text-justify">Un clásico en azul y blanco que combina estilo urbano con
+                        comodidad para el uso
+                        diario. </p>
+                    <div class="d-grid gap-2 col-6 mx-auto">
+                        <a href="Formulario.html" class="btn btn-dark">Comprar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="assets/Imagenes/672469.webp" class="card-img-top" alt="Jordan 1">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Air Jordan 1 Low Ice Blue </h5>
+                    <p class="card-text text-justify">Su color azul claro ofrece un estilo fresco y elegante, perfecto
+                        para cualquier ocasión casual. </p>
+                    <div class="d-grid gap-2 col-6 mx-auto">
+                        <a href="Formulario.html" class="btn btn-dark">Comprar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="assets/Imagenes/images.jpeg" class="card-img-top" alt="Jordan 1">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Air Jordan 1 Low True Blue </h5>
+                    <p class="card-text text-justify">Inspirado en uno de los colores más icónicos de Jordan, ofrece un
+                        look deportivo y llamativo. </p>
+                    <div class="d-grid gap-2 col-6 mx-auto">
+                        <a href="Formulario.html" class="btn btn-dark">Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+
+    <!-- Uso de lista -->
+    <div class="container mt-3">
+        <ul class="list-group">
+            <li class="list-group-item active" aria-current="true">Pasos para realizar tu Compra</li>
+            <li class="list-group-item">1. Selecciona el modelo de tennis de tu interes</li>
+            <li class="list-group-item">2. Dale click al boton de comprar</li>
+            <li class="list-group-item">3. Rellena el formulario que se te presenta</li>
+            <li class="list-group-item">4. Un acesor de ventas se pondra en contacto contigo</li>
+            <li class="list-group-item">5. Y Listo asi de facil es realizar compras en nuestra web!</li>
+        </ul>
+    </div>
+    <br>
+    <br>
+    <!-- Uso de Pagination -->
+
+    <nav aria-label="">
+        <ul class="pagination justify-content-center">
+            <li class="page-item"><a href="index.html" class="page-link">Previous</a></li>
+            <li class="page-item"><a class="page-link" href="index.html">1</a></li>
+            <li class="page-item active">
+                <a class="page-link" href="#" aria-current="page">2</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="Formulario.html">3</a></li>
+            <li class="page-item"><a class="page-link" href="Formulario.html">Next</a></li>
+        </ul>
+    </nav>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p class="mb-0">Todos los derechos reservados &copy; 2026</p>
+    </footer>
+
+
+</body>
+
+</html>
